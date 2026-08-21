@@ -1,0 +1,39 @@
+{
+  "question": "how do I respond to a sev-1 incident?",
+  "answer": "[mock-llm] Acknowledged: Question: how do I respond to a sev-1 incident?",
+  "citations": [],
+  "retrieved": [
+    {
+      "id": 1,
+      "text": "- Sev-1: Complete outage of a customer-facing service. Page on-call immediately.\n- Sev-2: Major degradation affecting many customers. Acknowledge within 15 min.\n- Sev-3: Minor issue affecting some customers. Respond within four hours.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/engineering_runbook.md",
+      "section": "Incident Response Runbook > Severity Levels",
+      "distance": 0.4637564420700073
+    },
+    {
+      "id": 2,
+      "text": "1. Acknowledge the page and join the incident bridge.\n2. Identify the impacted service from the monitoring dashboard.\n3. Apply mitigations from the service playbook before debugging root cause.\n4. Communicate status updates to customers every 30 minutes.\n5. After resolution, write a postmortem within five business days.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/engineering_runbook.md",
+      "section": "Incident Response Runbook > Steps During an Incident",
+      "distance": 0.5613002777099609
+    },
+    {
+      "id": 3,
+      "text": "Each postmortem must cover: timeline, impact, root cause, what went well,\nwhat went poorly, and action items with owners and due dates.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/engineering_runbook.md",
+      "section": "Incident Response Runbook > Postmortem Template",
+      "distance": 0.6821168661117554
+    },
+    {
+      "id": 4,
+      "text": "All employees are expected to treat colleagues with respect. Harassment,\ndiscrimination, and retaliation are strictly prohibited and may result in\ntermination.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/company_handbook.md",
+      "section": "Acme Corp Employee Handbook > Code of Conduct",
+      "distance": 0.8899436593055725
+    }
+  ],
+  "timings": {
+    "retrieve_s": 0.006,
+    "generate_s": 0.0
+  }
+}

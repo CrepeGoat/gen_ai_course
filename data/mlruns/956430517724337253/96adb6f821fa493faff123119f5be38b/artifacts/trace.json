@@ -1,0 +1,39 @@
+{
+  "question": "how many vacation days do I get?",
+  "answer": "[mock-llm] Acknowledged: Question: how many vacation days do I get?",
+  "citations": [],
+  "retrieved": [
+    {
+      "id": 1,
+      "text": "Full-time employees accrue 15 days of paid vacation per year, increasing\nto 20 days after three years of service. Vacation requests must be submitted\nat least two weeks in advance through the HR portal.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/company_handbook.md",
+      "section": "Acme Corp Employee Handbook > Vacation Policy",
+      "distance": 0.2993423342704773
+    },
+    {
+      "id": 2,
+      "text": "Employees may work remotely up to three days per week with manager approval.\nFully remote arrangements require approval from the department head and HR.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/company_handbook.md",
+      "section": "Acme Corp Employee Handbook > Remote Work Policy",
+      "distance": 0.740880012512207
+    },
+    {
+      "id": 3,
+      "text": "Billing is monthly, based on usage. Invoices are issued on the first business\nday of each month. Payment is due within 30 days.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/product_faq.md",
+      "section": "Acme Cloud Platform FAQ > How does billing work?",
+      "distance": 0.8059914112091064
+    },
+    {
+      "id": 4,
+      "text": "- Sev-1: Complete outage of a customer-facing service. Page on-call immediately.\n- Sev-2: Major degradation affecting many customers. Acknowledge within 15 min.\n- Sev-3: Minor issue affecting some customers. Respond within four hours.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/engineering_runbook.md",
+      "section": "Incident Response Runbook > Severity Levels",
+      "distance": 0.8570692539215088
+    }
+  ],
+  "timings": {
+    "retrieve_s": 0.006,
+    "generate_s": 0.0
+  }
+}

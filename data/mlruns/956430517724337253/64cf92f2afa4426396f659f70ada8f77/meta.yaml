@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/mlruns/956430517724337253/64cf92f2afa4426396f659f70ada8f77/artifacts
+end_time: 1779773609954
+entry_point_name: ''
+experiment_id: '956430517724337253'
+lifecycle_stage: active
+run_id: 64cf92f2afa4426396f659f70ada8f77
+run_name: k=2 | how many vacation days do I ge
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779773609666
+status: 3
+tags: []
+user_id: jameswatson

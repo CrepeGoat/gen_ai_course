@@ -1,0 +1,25 @@
+{
+  "question": "how often must we communicate during an incident?",
+  "answer": "[mock-llm] Acknowledged: Question: how often must we communicate during an incident?",
+  "citations": [],
+  "retrieved": [
+    {
+      "id": 1,
+      "text": "1. Acknowledge the page and join the incident bridge.\n2. Identify the impacted service from the monitoring dashboard.\n3. Apply mitigations from the service playbook before debugging root cause.\n4. Communicate status updates to customers every 30 minutes.\n5. After resolution, write a postmortem within five business days.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/engineering_runbook.md",
+      "section": "Incident Response Runbook > Steps During an Incident",
+      "distance": 0.6447758674621582
+    },
+    {
+      "id": 2,
+      "text": "- Sev-1: Complete outage of a customer-facing service. Page on-call immediately.\n- Sev-2: Major degradation affecting many customers. Acknowledge within 15 min.\n- Sev-3: Minor issue affecting some customers. Respond within four hours.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/engineering_runbook.md",
+      "section": "Incident Response Runbook > Severity Levels",
+      "distance": 0.6732617616653442
+    }
+  ],
+  "timings": {
+    "retrieve_s": 0.007,
+    "generate_s": 0.0
+  }
+}

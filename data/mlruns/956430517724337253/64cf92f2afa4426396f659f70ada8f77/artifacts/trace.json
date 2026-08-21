@@ -1,0 +1,25 @@
+{
+  "question": "how many vacation days do I get?",
+  "answer": "[mock-llm] Acknowledged: Question: how many vacation days do I get?",
+  "citations": [],
+  "retrieved": [
+    {
+      "id": 1,
+      "text": "Full-time employees accrue 15 days of paid vacation per year, increasing\nto 20 days after three years of service. Vacation requests must be submitted\nat least two weeks in advance through the HR portal.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/company_handbook.md",
+      "section": "Acme Corp Employee Handbook > Vacation Policy",
+      "distance": 0.2993423342704773
+    },
+    {
+      "id": 2,
+      "text": "Employees may work remotely up to three days per week with manager approval.\nFully remote arrangements require approval from the department head and HR.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/company_handbook.md",
+      "section": "Acme Corp Employee Handbook > Remote Work Policy",
+      "distance": 0.740880012512207
+    }
+  ],
+  "timings": {
+    "retrieve_s": 0.275,
+    "generate_s": 0.0
+  }
+}

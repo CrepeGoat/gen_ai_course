@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/mlruns/956430517724337253/84f060c469a943699f562efe2c12ba9c/artifacts
+end_time: 1779773610563
+entry_point_name: ''
+experiment_id: '956430517724337253'
+lifecycle_stage: active
+run_id: 84f060c469a943699f562efe2c12ba9c
+run_name: 'k=4 | how often must we communicate '
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779773610553
+status: 3
+tags: []
+user_id: jameswatson

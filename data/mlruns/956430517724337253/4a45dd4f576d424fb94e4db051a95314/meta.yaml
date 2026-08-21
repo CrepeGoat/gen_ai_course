@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/mlruns/956430517724337253/4a45dd4f576d424fb94e4db051a95314/artifacts
+end_time: 1779773610499
+entry_point_name: ''
+experiment_id: '956430517724337253'
+lifecycle_stage: active
+run_id: 4a45dd4f576d424fb94e4db051a95314
+run_name: k=2 | how is data protected at rest?
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779773610266
+status: 3
+tags: []
+user_id: jameswatson

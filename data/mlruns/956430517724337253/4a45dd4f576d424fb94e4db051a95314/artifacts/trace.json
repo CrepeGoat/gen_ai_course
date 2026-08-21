@@ -1,0 +1,25 @@
+{
+  "question": "how is data protected at rest?",
+  "answer": "[mock-llm] Acknowledged: Question: how is data protected at rest?",
+  "citations": [],
+  "retrieved": [
+    {
+      "id": 1,
+      "text": "All data is encrypted at rest with AES-256 and in transit with TLS 1.3.\nCustomers can also bring their own keys (BYOK) via the key management service.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/product_faq.md",
+      "section": "Acme Cloud Platform FAQ > How is data encrypted?",
+      "distance": 0.552058219909668
+    },
+    {
+      "id": 2,
+      "text": "All employees are expected to treat colleagues with respect. Harassment,\ndiscrimination, and retaliation are strictly prohibited and may result in\ntermination.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/company_handbook.md",
+      "section": "Acme Corp Employee Handbook > Code of Conduct",
+      "distance": 0.8673445582389832
+    }
+  ],
+  "timings": {
+    "retrieve_s": 0.228,
+    "generate_s": 0.0
+  }
+}

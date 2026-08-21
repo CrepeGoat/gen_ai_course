@@ -1,0 +1,39 @@
+{
+  "question": "how do I expense a $750 dinner with a customer?",
+  "answer": "[mock-llm] Acknowledged: Question: how do I expense a $750 dinner with a customer?",
+  "citations": [],
+  "retrieved": [
+    {
+      "id": 1,
+      "text": "Business expenses up to $500 may be approved by a direct manager. Expenses\nabove $500 require finance department approval. Submit receipts within 30\ndays through the expense portal.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/company_handbook.md",
+      "section": "Acme Corp Employee Handbook > Expense Reimbursement",
+      "distance": 0.5236510038375854
+    },
+    {
+      "id": 2,
+      "text": "Each model owner is responsible for tracking inference cost per request and\nkeeping it within the budget approved at the design review.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/ml_principles.md",
+      "section": "Acme ML Principles > Cost",
+      "distance": 0.7636363506317139
+    },
+    {
+      "id": 3,
+      "text": "Billing is monthly, based on usage. Invoices are issued on the first business\nday of each month. Payment is due within 30 days.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/product_faq.md",
+      "section": "Acme Cloud Platform FAQ > How does billing work?",
+      "distance": 0.7825828790664673
+    },
+    {
+      "id": 4,
+      "text": "Full-time employees accrue 15 days of paid vacation per year, increasing\nto 20 days after three years of service. Vacation requests must be submitted\nat least two weeks in advance through the HR portal.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/company_handbook.md",
+      "section": "Acme Corp Employee Handbook > Vacation Policy",
+      "distance": 0.8247408270835876
+    }
+  ],
+  "timings": {
+    "retrieve_s": 0.274,
+    "generate_s": 0.0
+  }
+}

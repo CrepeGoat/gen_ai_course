@@ -1,0 +1,8 @@
+artifact_location: file:///Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/mlruns/956430517724337253
+creation_time: 1779773596991
+experiment_id: '956430517724337253'
+last_update_time: 1779773596991
+lifecycle_stage: active
+name: retrieval_agent
+trace_location: null
+workspace: default

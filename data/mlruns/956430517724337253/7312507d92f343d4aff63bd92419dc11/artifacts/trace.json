@@ -1,0 +1,39 @@
+{
+  "question": "what is the SLA?",
+  "answer": "[mock-llm] Acknowledged: Question: what is the SLA?",
+  "citations": [],
+  "retrieved": [
+    {
+      "id": 1,
+      "text": "The platform offers a 99.95% uptime SLA for Standard tier and 99.99% for\nEnterprise tier. Service credits apply automatically when SLAs are missed.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/product_faq.md",
+      "section": "Acme Cloud Platform FAQ > What is the SLA?",
+      "distance": 0.43007349967956543
+    },
+    {
+      "id": 2,
+      "text": "Deployed models must emit latency, throughput, error rate, and at least one\nquality metric. Quality drift triggers an automatic alert to the owning team.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/ml_principles.md",
+      "section": "Acme ML Principles > Monitoring",
+      "distance": 0.8509055376052856
+    },
+    {
+      "id": 3,
+      "text": "- Sev-1: Complete outage of a customer-facing service. Page on-call immediately.\n- Sev-2: Major degradation affecting many customers. Acknowledge within 15 min.\n- Sev-3: Minor issue affecting some customers. Respond within four hours.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/engineering_runbook.md",
+      "section": "Incident Response Runbook > Severity Levels",
+      "distance": 0.8897008895874023
+    },
+    {
+      "id": 4,
+      "text": "Each model owner is responsible for tracking inference cost per request and\nkeeping it within the budget approved at the design review.",
+      "source": "/Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/sample_documents/ml_principles.md",
+      "section": "Acme ML Principles > Cost",
+      "distance": 0.8907798528671265
+    }
+  ],
+  "timings": {
+    "retrieve_s": 0.005,
+    "generate_s": 0.0
+  }
+}

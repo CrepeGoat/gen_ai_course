@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/jameswatson/MyDocuments/CUBoulder/genai/gen_ai_course/data/mlruns/956430517724337253/7312507d92f343d4aff63bd92419dc11/artifacts
+end_time: 1779773610531
+entry_point_name: ''
+experiment_id: '956430517724337253'
+lifecycle_stage: active
+run_id: 7312507d92f343d4aff63bd92419dc11
+run_name: k=4 | what is the SLA?
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779773610522
+status: 3
+tags: []
+user_id: jameswatson
